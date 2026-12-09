@@ -1,0 +1,8 @@
+# Install everything with this command (from cmd, inside the project folder):
+#     pip install -r requirements.txt
+# Or run the app directly:
+#     streamlit run app.py
+streamlit
+torch
+torchvision
+pillow
