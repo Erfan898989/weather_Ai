@@ -1,0 +1,8 @@
+# Install everything with this command (from cmd, inside the WEATHER folder):
+#     pip install -r code/requirements.txt
+torch
+torchvision
+scikit-learn
+matplotlib
+pillow
+kagglehub>=1.0.2  # older kagglehub versions do not understand the new KGAT_ token
