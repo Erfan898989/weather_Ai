@@ -286,7 +286,12 @@ if __name__ == "__main__":
     )
 
     if uploaded_file is not None:
-        image = Image.open(uploaded_file).convert("RGB")
+        image = Image.open(uploaded_file)
+        # Phone photos can be huge (tens of megapixels); shrink before
+        # converting/display/predict so Streamlit Cloud does not run
+        # out of memory on a large upload.
+        image.thumbnail((1024, 1024))
+        image = image.convert("RGB")
 
         st.image(
             image,
